@@ -1,0 +1,9 @@
+# 按项目需要增删，固定版本号可保证环境可复现
+# 示例：
+# torch>=2.0
+# transformers
+# datasets
+# numpy
+# pandas
+# python-dotenv
+# openai

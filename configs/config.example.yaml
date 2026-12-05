@@ -1,0 +1,14 @@
+# 训练/运行配置示例
+model:
+  name: "your-model"
+  max_length: 2048
+
+training:
+  batch_size: 8
+  learning_rate: 0.0002
+  epochs: 3
+  checkpoint_dir: "checkpoints/"
+
+data:
+  train_path: "data/train"
+  eval_path: "data/eval"

@@ -1,0 +1,72 @@
+# ========== 机密信息（最重要！） ==========
+.env
+.env.local
+*.key
+*.pem
+secrets/
+*secret*
+!*.example
+
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.so
+
+# ========== 虚拟环境 ==========
+venv/
+.venv/
+env/
+.env/
+conda-env/
+
+# ========== Jupyter ==========
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ========== 数据与模型（体积大，不上传） ==========
+data/*
+!data/.gitkeep
+datasets/
+models/*
+!models/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.gguf
+
+# ========== 训练日志与实验产物 ==========
+logs/
+runs/
+outputs/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+*.tfevents.*
+
+# ========== 缓存 ==========
+.cache/
+.huggingface/
+transformers_cache/
+*.tmp
+*.bak
+
+# ========== 操作系统 ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== IDE ==========
+.idea/
+*.swp
+# .vscode/  # 如果想共享编辑器配置给团队，删除本行注释
